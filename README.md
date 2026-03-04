@@ -121,13 +121,6 @@ pip install -r requirements.txt
 Tạo file `.env` tại thư mục gốc của dự án:
 
 ```env
-# ── Bắt buộc để crawl Facebook ──────────────────────────────────────
-# Lấy từ DevTools (F12) → Network → chọn bất kỳ request đến facebook.com
-# → Headers → "cookie" và "x-fb-lsd" hoặc tương đương.
-
-FB_COOKIE=datr=xxx; sb=xxx; c_user=xxx; xs=xxx; ...
-LSD=xxx
-
 # ── Tuỳ chọn: Proxy ─────────────────────────────────────────────────
 # PROXY=http://username:password@host:port
 ```
